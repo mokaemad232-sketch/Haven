@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://haven-ccb.pages.dev/sitemap.xml
